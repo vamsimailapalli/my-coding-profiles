@@ -5,8 +5,8 @@ class Solution {
         for(int i=0;i<nums.length;i++){
             map.put(nums[i],map.getOrDefault(nums[i],0)+1);
         }
-        for(int i:map.keySet()){
-        if(map.get(i)>nums.length/3){
+        for(int i:nums){
+        if(map.get(i)>nums.length/3 && !ans.contains(i)){
         ans.add(i);
         }
 
