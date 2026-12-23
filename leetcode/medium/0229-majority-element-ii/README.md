@@ -48,9 +48,9 @@ Output: [1,2]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 14 ms (beats 40.79%)  
-**Memory:** 53 MB (beats 6.06%)  
-**Submitted:** 2026-12-23T16:58:32.641Z  
+**Runtime:** 15 ms (beats 30.01%)  
+**Memory:** 51.6 MB (beats 83.72%)  
+**Submitted:** 2026-12-23T16:59:07.315Z  
 
 ```java
 class Solution {
@@ -60,8 +60,8 @@ class Solution {
         for(int i=0;i<nums.length;i++){
             map.put(nums[i],map.getOrDefault(nums[i],0)+1);
         }
-        for(int i:map.keySet()){
-        if(map.get(i)>nums.length/3){
+        for(int i:nums){
+        if(map.get(i)>nums.length/3 && !ans.contains(i)){
         ans.add(i);
         }
 
