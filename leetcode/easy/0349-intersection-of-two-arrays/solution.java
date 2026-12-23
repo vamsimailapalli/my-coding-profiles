@@ -9,10 +9,11 @@ class Solution {
             if(set1.contains(num))
             set2.add(num);
         }
-        List<Integer>list=new ArrayList<>(set2);
+        
         int res[]=new int[set2.size()];
-        for(int i=0;i<set2.size();i++){
-            res[i]=list.get(i);
+        int i=0;
+        for(int num:set2){
+            res[i++]=num;
         }
         return res;
         
