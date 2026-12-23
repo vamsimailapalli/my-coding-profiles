@@ -37,9 +37,9 @@ Explanation: [4,9] is also accepted.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 3 ms (beats 66.11%)  
-**Memory:** 44.6 MB (beats 24.83%)  
-**Submitted:** 2026-12-23T17:48:18.823Z  
+**Runtime:** 2 ms (beats 98.03%)  
+**Memory:** 44.3 MB (beats 78.78%)  
+**Submitted:** 2026-12-23T17:50:02.303Z  
 
 ```java
 class Solution {
@@ -53,10 +53,11 @@ class Solution {
             if(set1.contains(num))
             set2.add(num);
         }
-        List<Integer>list=new ArrayList<>(set2);
+        
         int res[]=new int[set2.size()];
-        for(int i=0;i<set2.size();i++){
-            res[i]=list.get(i);
+        int i=0;
+        for(int num:set2){
+            res[i++]=num;
         }
         return res;
         
