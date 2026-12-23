@@ -6,7 +6,8 @@ class Solution {
             map.put(nums[i],map.getOrDefault(nums[i],0)+1);
         }
         for(int i:nums){
-        if(map.get(i)>nums.length/3 && !ans.contains(i)){
+            int count=map.getOrDefault(i,0);
+        if(count>nums.length/3 && !ans.contains(i)){
         ans.add(i);
         }
 
