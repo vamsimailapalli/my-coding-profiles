@@ -40,24 +40,29 @@ Bolded numbers were flipped from 0 to 1. The longest subarray is underlined.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.5 MB  
-**Submitted:** 2026-12-25T17:01:16.469Z  
+**Runtime:** 4 ms (beats 81.74%)  
+**Memory:** 54.5 MB (beats 79.74%)  
+**Submitted:** 2026-12-27T05:55:02.641Z  
 
 ```java
 class Solution {
     public int longestOnes(int[] nums, int k) {
-        int maxlength=0,z=0;
-        for(int i=0;i<nums.length;i++){
-            z=0;
-            for(int j=i;j<nums.length;j++){
-                if(nums[j]==0){
-                    z++;
-                }
-                if(z<=k){
-                    maxlength=Math.max(maxlength,j-i+1);
-                }
+        int n=nums.length,l=0,r=0,z=0;
+        int maxlength=0;
+        while(r<n){
+            if(nums[r]==0){
+                z++;
             }
+            while(z>k){
+                if(nums[l]==0){
+                    z--;
+                }
+                l++;
+            }
+            if(z<=k){
+                maxlength=Math.max(maxlength,r-l+1);
+            }
+            r++;
         }
         return maxlength;
         
