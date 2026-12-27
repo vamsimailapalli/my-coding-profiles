@@ -41,8 +41,8 @@ Bolded numbers were flipped from 0 to 1. The longest subarray is underlined.
 
 **Language:** Java  
 **Runtime:** 4 ms (beats 81.74%)  
-**Memory:** 54.5 MB (beats 79.74%)  
-**Submitted:** 2026-12-27T05:55:02.641Z  
+**Memory:** 54.4 MB (beats 88.89%)  
+**Submitted:** 2026-12-27T06:06:20.589Z  
 
 ```java
 class Solution {
@@ -53,7 +53,7 @@ class Solution {
             if(nums[r]==0){
                 z++;
             }
-            while(z>k){
+            if(z>k){
                 if(nums[l]==0){
                     z--;
                 }
