@@ -6,6 +6,11 @@ class Solution {
             if(nums[mid]==target){
                 return true;
             }
+            if(nums[low]==nums[mid] && nums[mid]==nums[high]){
+                low++;
+                high--;
+                continue;
+            }
             if(nums[low]<=nums[mid]){
                 if(nums[low]<=target && target<=nums[mid]){
                     high=mid-1;
