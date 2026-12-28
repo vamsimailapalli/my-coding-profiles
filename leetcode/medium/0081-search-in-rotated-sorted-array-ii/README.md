@@ -48,9 +48,9 @@ Output: false
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.8 MB  
-**Submitted:** 2026-12-28T18:04:25.924Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 44.6 MB (beats 26.33%)  
+**Submitted:** 2026-12-28T18:04:31.045Z  
 
 ```java
 class Solution {
@@ -60,6 +60,11 @@ class Solution {
             int mid=(low+high)/2;
             if(nums[mid]==target){
                 return true;
+            }
+            if(nums[low]==nums[mid] && nums[mid]==nums[high]){
+                low++;
+                high--;
+                continue;
             }
             if(nums[low]<=nums[mid]){
                 if(nums[low]<=target && target<=nums[mid]){
